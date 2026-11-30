@@ -1,12 +1,16 @@
-import { StyleSheet, Text} from "react-native";
+import { StyleSheet, Text } from "react-native";
 
+import Images from "@/components/empresa/images";
+
+//agrupar os elementos com tags vazias <> e </>
 export default function Footer() {
   return (
-    
-    <Text style={estilo.texto} >
+    <>
+      <Images endereco={require('@/assets/images/wayneImage.jpg')} />
+      <Text style={estilo.texto}>
         Wayne Corp - Gotham LTDA®
-    </Text>
-
+      </Text>
+    </>
   );
 }
 
@@ -15,7 +19,7 @@ const estilo = StyleSheet.create({
     fontSize: 12,
     color: "white",
     textAlign: "center",
-    marginTop: 32,
+    marginTop: 12,
     marginBottom: 16,
   },
 });

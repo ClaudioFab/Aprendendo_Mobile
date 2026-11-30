@@ -5,7 +5,7 @@ import Images from "@/components/empresa/images";
 export default function Header() {
   return (
     <View style={estilo.container}>
-      <Images />
+      <Images endereco={require('@/assets/images/batLogo.png')} />
       <Text style={estilo.titulo}>Wayne Corp</Text>
 
       <Text style={estilo.subtitulo}>Recursos para Gotham LTDA®</Text>

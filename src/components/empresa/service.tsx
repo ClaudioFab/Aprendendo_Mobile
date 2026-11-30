@@ -27,6 +27,7 @@ const estilo = StyleSheet.create({
     padding: 20,
     borderRadius: 12,
     marginTop: 16,
+    marginBottom: 5,
     borderWidth: 1,
     borderColor: "#8d8e8f",
   },

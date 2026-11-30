@@ -1,14 +1,28 @@
-import { Image, StyleSheet, View } from "react-native";
 
-export default function Images() {
-  return (
-    <View >
-      <Image style={estilo.imagem}
-        //@ volta na raíz
-        source={require("@/assets/images/batLogo.png")}
-      />
-    </View>
-  );
+import { Image, ImageSourcePropType, StyleSheet, View } from 'react-native';
+
+type ImageProps = {endereco: ImageSourcePropType};
+
+//Original
+//@ volta na raíz
+// export default function Images() {
+//   return (
+//     <View >
+//       <Image style={estilo.imagem}
+//         source={require("@/assets/images/batLogo.png")}
+//       />
+//     </View>
+//   );
+// }
+
+export default function Img({endereco}:ImageProps ){
+    return (
+        <View>
+            <Image style={estilo.imagem}
+                source={endereco}
+            />
+        </View>
+    );
 }
 
 const estilo = StyleSheet.create({
@@ -17,11 +31,6 @@ const estilo = StyleSheet.create({
     height: 100,
     alignSelf: "center",
     resizeMode: "contain",
-  },
-  container: {
-    flex: 1,
-    padding: 32,
-    justifyContent: "center",
-    backgroundColor: "#09090a",
-  },
+    marginTop: 10,
+  }
 });
