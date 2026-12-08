@@ -1,7 +1,7 @@
 //Importação de recursos
 import { StyleSheet, Text, ScrollView } from "react-native";
 
-import Header from "@/components/empresa/header";
+import Header from "@/components/empresa/header2";
 import Service from "@/components/empresa/service";
 import Footer from "@/components/empresa/footer";
 
@@ -50,7 +50,9 @@ const servicos = [
 export default function HomeScreen() {
   return (
     <ScrollView style={estilo.container}>
-      <Header />
+      <Header
+      nome="Wayne Corp"
+      slogan="Recursos para Gotham LTDA®" />
       <Text style={estilo.secao}> Nossos Novos Serviços</Text>
 
       {servicos.map((servico) => (
