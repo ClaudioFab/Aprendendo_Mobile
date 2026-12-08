@@ -1,7 +1,7 @@
 //const produtos = ['Notebook', 'Mouse', 'Teclado'];
 //console.log(produtos);
 
-import { StyleSheet, Text, View } from "react-native";
+import { Text, View } from "react-native";
 
 const produtos = [
   { idProduto: 1, nome: "Notebook", preco: 3500 },
@@ -15,6 +15,7 @@ export default function HomeScreen() {
   return (
     <View>
       {produtos.map((produto) => (
+        //Informação exibida*
         <Text key={produto.idProduto}>
           {produto.nome} - R$ {produto.preco.toFixed(2)}
         </Text>
