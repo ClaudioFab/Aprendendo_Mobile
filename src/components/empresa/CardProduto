@@ -1,0 +1,10 @@
+import type {Produto} from '@/data/produtos';
+
+type CardProdutoProps = {
+    produto: Produto;
+}
+
+export default function CardProduto({produto}:CardProdutoProps) {
+    
+}
+

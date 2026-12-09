@@ -6,10 +6,8 @@ import Images from "@/components/empresa/images";
 export default function Footer() {
   return (
     <>
-      <Images endereco={require('@/assets/images/wayneImage.jpg')} />
-      <Text style={estilo.texto}>
-        Wayne Corp - Gotham LTDA®
-      </Text>
+      <Images endereco={require("@/assets/images/wayneImage.jpg")} />
+      <Text style={estilo.texto}>Wayne Corp - Gotham LTDA®</Text>
     </>
   );
 }

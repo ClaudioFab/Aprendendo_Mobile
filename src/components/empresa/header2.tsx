@@ -12,13 +12,9 @@ export default function Header(props: HeaderProps) {
   return (
     <View style={estilo.container}>
       <Images endereco={require("@/assets/images/batLogo.png")} />
-      <Text style={estilo.titulo}>
-        {props.nome}
-        </Text>
+      <Text style={estilo.titulo}>{props.nome}</Text>
 
-      <Text style={estilo.subtitulo}>
-        {props.slogan}
-        </Text>
+      <Text style={estilo.subtitulo}>{props.slogan}</Text>
     </View>
   );
 }
