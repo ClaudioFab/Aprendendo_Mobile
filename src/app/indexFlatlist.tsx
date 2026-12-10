@@ -5,6 +5,7 @@ import CardProduto from "@/components/empresa/CardProduto";
 import Header from "@/components/empresa/header2";
 import Footer from "@/components/empresa/footer";
 import Service from "@/components/empresa/service";
+import { FooterComponent } from "react-native-screens/lib/typescript/components/ScreenFooter";
 
 export default function HomeScreen() {
   return (
@@ -33,73 +34,18 @@ export default function HomeScreen() {
           
         </View>
       }
+      ListEmptyComponent={
+        <Text style={estilo.vazio}>
+          Nenhum Produto cadastrado.
+        </Text>
+      }
+      ListFooterComponent={
+        <Footer/>
+      }
     />
     </ScrollView>
   );
 }
-
-// const servicos = [
-//   {
-//     /*card 1*/
-//     id: 1,
-//     titulo: "Desenvolvimento de Sistemas",
-//     descricao: "Software sob medida, automação e inovação tecnológica.",
-//     preco: 199.9,
-//   },
-
-//   {
-//     /*card 2*/
-//     id: 2,
-//     titulo: "Consultoria em Tecnologia",
-//     descricao: "Diagnóstico tecnológico e soluções estratégicas para negócios.",
-//     preco: 99.9,
-//   },
-
-//   {
-//     /*card 3*/
-//     id: 3,
-//     titulo: "Ferramentas para vigilantes",
-//     descricao:
-//       "Criando tecnologia inovadora para empresas e pessoas vestidas de morcego.",
-//     preco: 249.9,
-//   },
-//   {
-//     /*card 4*/
-//     id: 4,
-//     titulo: "Suporte Técnico",
-//     descricao: "Atendimento especializado para empresas.",
-//     preco: 399.9,
-//   },
-//   {
-//     /*card 5*/
-//     id: 5,
-//     titulo: "Desenvolvimento de Sistemas",
-//     descricao: "Software sob medida, automação e inovação tecnológica.",
-//     preco: 199.9,
-//   },
-// ];
-
-//Main
-// export default function HomeScreen() {
-//   return (
-//     <ScrollView style={estilo.container}>
-//       <Header nome="Wayne Corp" slogan="Recursos para Gotham LTDA®" />
-//       <Text style={estilo.titulo}> Nossos Novos Serviços</Text>
-
-//       {servicos.map((servico) => (
-//         //Informação exibida(exemploMaps.tsx)
-//         <Service
-//           key={servico.id}
-//           titulo={servico.titulo}
-//           descricao={servico.descricao}
-//           preco={servico.preco}
-//         />
-//       ))}
-
-//       <Footer />
-//     </ScrollView>
-//   );
-// }
 
 // Index.
 const estilo = StyleSheet.create({
