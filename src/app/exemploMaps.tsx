@@ -23,12 +23,3 @@ export default function HomeScreen() {
     </View>
   );
 }
-
-// export default function HomeScreen() {
-//        const nomes = produtos.map((produto)=> produto.nome);
-//        return(
-//         <View>
-//             <Text>{nomes.join(", ")} </Text>
-//         </View>
-//     );
-// }

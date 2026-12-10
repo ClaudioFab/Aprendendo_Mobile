@@ -1,11 +1,25 @@
 //Importação de recursos
-import { StyleSheet, Text, ScrollView, FlatList, View } from "react-native";
+import {
+  StyleSheet,
+  Text,
+  ScrollView,
+  FlatList,
+  View,
+  TouchableOpacity,
+} from "react-native";
+
+//Importação do Link para navegação
+
 import { produtos } from "@/data/produtos";
+
 import CardProduto from "@/components/empresa/CardProduto";
 import Header from "@/components/empresa/header2";
 import Footer from "@/components/empresa/footer";
 import Service from "@/components/empresa/service";
+
 import { FooterComponent } from "react-native-screens/lib/typescript/components/ScreenFooter";
+
+import { Link } from "expo-router";
 
 export default function HomeScreen() {
   return (
@@ -14,35 +28,36 @@ export default function HomeScreen() {
         style={estilo.container}
         data={produtos}
         keyExtractor={(item) => item.id.toString()}
-        renderItem={({ item }) =>
-        <CardProduto produto={item} />
-      }
-      ListHeaderComponent={
-        <View>
-          <Header 
-          nome="Wayne BatCorp"
-          slogan="Recursos para Gotham LTDA®"
-          />
+        renderItem={({ item }) => <CardProduto produto={item} />}
+        ListHeaderComponent={
+          <View>
+            <Header nome="Wayne BatCorp" slogan="Recursos para Gotham LTDA®" />
 
-          <Text style={estilo.titulo}>
-            Catálogo de Produtos
-          </Text>
+            <Text style={estilo.titulo}>Catálogo de Produtos</Text>
 
-          <Text style={estilo.produtos}>
-            Produtos cadastrados: {produtos.length}
-          </Text>
-          
-        </View>
-      }
-      ListEmptyComponent={
-        <Text style={estilo.vazio}>
-          Nenhum Produto cadastrado.
-        </Text>
-      }
-      ListFooterComponent={
-        <Footer/>
-      }
-    />
+            <Text style={estilo.produtos}>
+              Produtos cadastrados: {produtos.length}
+            </Text>
+          </View>
+        }
+        ListEmptyComponent={
+          <Text style={estilo.vazio}>Nenhum Produto cadastrado.</Text>
+        }
+        ListFooterComponent={
+          <View>
+            {/*Botão de navegação para o index */}
+            {/*-----------------------------------------------------------------*/}
+            <Link href="/" asChild>
+              <TouchableOpacity style={estilo.botao}>
+                <Text style={estilo.textoBotao}>Voltar</Text>
+              </TouchableOpacity>
+            </Link>
+            {/*-----------------------------------------------------------------*/}
+
+            <Footer />
+          </View>
+        }
+      />
     </ScrollView>
   );
 }
@@ -76,9 +91,27 @@ const estilo = StyleSheet.create({
     color: "#64748B",
     marginTop: 40,
   },
-  produtos:{
+  produtos: {
     color: "#acafb3",
     fontSize: 15,
+    fontWeight: "bold",
+  },
+
+  //Estilos para o botão e o texto dele
+  botao: {
+    backgroundColor: "black",
+    padding: 15,
+    fontWeight: "bold",
+    borderRadius: 8,
+    alignItems: "center",
+    marginTop: 20,
+    marginBottom: 20,
+    borderWidth: 5,
+    borderColor: "#fcfcfc",
+  },
+  textoBotao: {
+    color: "white",
+    fontSize: 16,
     fontWeight: "bold",
   },
 });

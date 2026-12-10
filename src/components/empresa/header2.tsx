@@ -41,5 +41,3 @@ const estilo = StyleSheet.create({
   },
 });
 
-//Wayne Corp
-//Recursos para Gotham LTDA®

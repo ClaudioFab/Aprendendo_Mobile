@@ -1,11 +1,10 @@
 //Importação de recursos
 
-  //EXTRA*
-// 1. ADICIONADO: TouchableOpacity na importação do react-native
+//TouchableOpacity na importação do react-native
 import { StyleSheet, Text, ScrollView, TouchableOpacity } from "react-native";
 
   //EXTRA*
-// 2. ADICIONADO: Importação do Link para navegação
+//Importação do Link para navegação
 import { Link } from "expo-router";
 
 import Header from "@/components/empresa/header";
@@ -43,11 +42,10 @@ export default function HomeScreen() {
         preco={399.99}
       />
 
-      {/* EXTRA* */}
-      {/* 3. ADICIONADO: Botão de navegação para o index2 */}
+      {/*Botão de navegação para o index*/}
       <Link href="/indexFlatlist" asChild>
         <TouchableOpacity style={estilo.botao}>
-          <Text style={estilo.textoBotao}>Ir para próxima página</Text>
+          <Text style={estilo.textoBotao}>Catálogo de Produtos</Text>
         </TouchableOpacity>
       </Link>
       <Footer />
@@ -72,15 +70,17 @@ const estilo = StyleSheet.create({
   },
 
   //EXTRA*
-  // 4. ADICIONADO: Estilos para o botão e o texto dele
+  //Estilos para o botão e o texto dele
   botao: {
-    backgroundColor: "#121225",
+    backgroundColor: "black",
     padding: 15,
     fontWeight: "bold",
     borderRadius: 8,
     alignItems: "center",
     marginTop: 20,
     marginBottom: 20,
+    borderWidth: 5,
+    borderColor: "#fcfcfc",
   },
   textoBotao: {
     color: "white",
