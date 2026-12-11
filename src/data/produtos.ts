@@ -11,7 +11,7 @@ export const produtos: Produto[] = [
         id: 1,
         nome: "Notebook Positivo Motion Q232A",
         categoria: "Computadores",
-        preco: 1299,
+        preco: 0.99,
         estoque: 1,
     },
     {
@@ -52,7 +52,7 @@ export const produtos: Produto[] = [
     },
     {
         id: 7,
-        nome: "Óculos de Visão Noturna Digital",
+        nome: "Óculos de Visão Noturna",
         categoria: "Tecnologia",
         preco: 899.90,
         estoque: 5,

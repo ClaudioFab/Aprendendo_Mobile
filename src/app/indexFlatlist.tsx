@@ -21,11 +21,13 @@ import { FooterComponent } from "react-native-screens/lib/typescript/components/
 
 import { Link } from "expo-router";
 
-
-//Filtrando produtos que possuem estoque
-const produtosDisponiveis = produtos.filter(
-  (produto) => produto.estoque > 0
-);
+//Filtrando produtos que possuem estoque e ordenando por menor preço
+//---------------------------------------------------------------------------
+const produtosDisponiveis = produtos
+.filter(( (produto) => produto.estoque > 0))
+//.sort((a, b) => a.preco - b.preco);Variante com =>
+.sort(function(a, b){return a.preco - b.preco});
+//---------------------------------------------------------------------------
 
 export default function HomeScreen() {
   return (
