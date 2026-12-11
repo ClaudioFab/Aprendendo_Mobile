@@ -9,7 +9,6 @@ import {
 } from "react-native";
 
 //Importação do Link para navegação
-
 import { produtos } from "@/data/produtos";
 
 import CardProduto from "@/components/empresa/CardProduto";
@@ -21,7 +20,8 @@ import { FooterComponent } from "react-native-screens/lib/typescript/components/
 
 import { Link } from "expo-router";
 
-//Filtrando produtos que possuem estoque e ordenando por menor preço
+//Filtrando produtos que possuem estoque maior que zero.
+//Ordenando por menor preço.
 //---------------------------------------------------------------------------
 const produtosDisponiveis = produtos
 .filter(( (produto) => produto.estoque > 0))
