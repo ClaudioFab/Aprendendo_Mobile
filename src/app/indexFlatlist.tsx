@@ -21,12 +21,19 @@ import { FooterComponent } from "react-native-screens/lib/typescript/components/
 
 import { Link } from "expo-router";
 
+
+//Filtrando produtos que possuem estoque
+const produtosDisponiveis = produtos.filter(
+  (produto) => produto.estoque > 0
+);
+
 export default function HomeScreen() {
   return (
     <ScrollView>
       <FlatList
         style={estilo.container}
-        data={produtos}
+        //Alterando data para filtrar com filter()
+        data={produtosDisponiveis}
         keyExtractor={(item) => item.id.toString()}
         renderItem={({ item }) => <CardProduto produto={item} />}
         ListHeaderComponent={
@@ -36,7 +43,11 @@ export default function HomeScreen() {
             <Text style={estilo.titulo}>Catálogo de Produtos</Text>
 
             <Text style={estilo.produtos}>
-              Produtos cadastrados: {produtos.length}
+       
+              Cadastrados: {produtos.length}
+              {"\n"}{"\n"}
+              Disponíveis: {produtosDisponiveis.length}
+
             </Text>
           </View>
         }
